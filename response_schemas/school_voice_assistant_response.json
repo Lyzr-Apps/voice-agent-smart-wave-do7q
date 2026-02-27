@@ -1,0 +1,8 @@
+{
+  "agent_name": "School Voice Assistant",
+  "agent_id": "69a1861d45fd585f880a903c",
+  "description": "Handles inbound school calls \u2014 answers admissions, fee, attendance, progress, and general queries using school knowledge base; collects leave requests; escalates emergencies to human staff with warm, conversational tone",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

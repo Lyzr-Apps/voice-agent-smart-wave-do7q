@@ -1,0 +1,24 @@
+{
+  "agent_name": "School Voice Assistant",
+  "agent_id": "69a1861d45fd585f880a903c",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "voice_config": {
+    "mode": "inbound",
+    "initiator": "human",
+    "language": "English",
+    "voice": "sage"
+  },
+  "rag_id": "69a1860800c2d274880f0074",
+  "schema": {
+    "intent_category": "string",
+    "response_text": "string",
+    "caller_query": "string",
+    "escalated": "boolean",
+    "attendance_logged": "boolean",
+    "student_name": "string",
+    "student_class": "string",
+    "resolution_summary": "string"
+  }
+}

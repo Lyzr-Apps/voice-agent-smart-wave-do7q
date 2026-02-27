@@ -1,0 +1,23 @@
+{
+  "agents": {
+    "school_voice_assistant": {
+      "agent_id": "69a1861d45fd585f880a903c",
+      "name": "School Voice Assistant",
+      "type": "voice",
+      "voice_config": {
+        "mode": "inbound",
+        "initiator": "human",
+        "language": "English",
+        "voice": "sage"
+      },
+      "rag_id": "69a1860800c2d274880f0074"
+    }
+  },
+  "knowledge_bases": {
+    "school_knowledge_base": {
+      "rag_id": "69a1860800c2d274880f0074",
+      "name": "school_knowledge_base",
+      "rag_name": "schoolknowledgebasejdaw"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Inbound Call",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "school_voice_assistant",
+      "type": "Agent",
+      "label": "School Voice Assistant",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Call Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "school_voice_assistant"
+    },
+    {
+      "source": "school_voice_assistant",
+      "target": "output_node"
+    }
+  ]
+}
